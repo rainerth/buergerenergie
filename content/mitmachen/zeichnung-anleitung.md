@@ -25,11 +25,13 @@ Die Zeichnung von Geschäftsanteilen an der **Bürgerenergie Bösingen-Herrenzim
 
 ## Wie viele Anteile kannst du zeichnen?
 
-Aktuell benötigen wir Anteile zu Finanzierung unseres ersten Projekts: die **PV-Anlage mit Batteriespeicher auf der Schule** im Ortsteil Bösingen. Die erfreulichen Zusagen im Rahmen der schriftlichen **Absichtserklärungen** zeigen, dass viele Bürger der jungen Genossenschaft beitreten möchten und die Anlage durch ihren Anteil finanzieren möchten. Aus den Erträgen werden nach einer Startphase auch Dividenden ausbezahlt werden. Wir haben alles vorbereitet  und jetzt wird es konkret: jeder, der von Anfang an dabei sein möchte, kann ab sofort Anteile zeichnen! Wir benötigen für dieses erste Projekt mit Nebenkosten und Mehrwertsteuer - die wir wieder zurückerstattet bekommen werden - 135.000€ an Kapital. 
+Das Zeichnungsziel für unser erstes Projekt ist erreicht: Für die **PV-Anlage mit Batteriespeicher auf der Schule** im Ortsteil Bösingen haben wir mit Nebenkosten und Mehrwertsteuer, die wir wieder zurückerstattet bekommen, 135.000 € an Kapital eingeplant. Am 30. November 2026 hatten 134 Mitglieder zusammen mehr als diese Summe gezeichnet. Vielen Dank an alle, die dabei sind!
+
+Wir freuen uns weiterhin über jedes neue Mitglied. Weil das Kapital für das erste Projekt beisammen ist, können wir bis zum nächsten Projekt aber nur Zeichnungen mit **einem Anteil** annehmen.
 
 - **Ein Geschäftsanteil beträgt 100 €** (§ 37 Abs. 1 unserer Satzung).
-- Du kannst mehrere Anteile auf einmal zeichnen. Später lassen sich jederzeit weitere Anteile dazu zeichnen.
-- Aktuell kannst du **bis zu 15 Anteile (1.500 €)** zeichnen. Wie viele Anteile je Mitglied möglich sind, richtet sich nach dem Kapitalbedarf unserer Projekte. Unser Ziel ist, dass möglichst viele Bürgerinnen und Bürger dabei sind.
+- Aktuell kannst du **einen Anteil (100 €)** zeichnen. Wie viele Anteile je Mitglied möglich sind, richtet sich nach dem Kapitalbedarf unserer Projekte. Unser Ziel ist, dass möglichst viele Bürgerinnen und Bürger dabei sind.
+- Sobald ein weiteres Projekt Kapital braucht, öffnen wir die Zeichnung wieder für mehr Anteile. Dann kannst du Anteile dazu zeichnen.
 - Die Anteile sind **kein Beitrag, sondern eine Einlage**. Sie wird über eine Dividende verzinst, über deren Höhe die Generalversammlung jährlich entscheidet, und bei einer Kündigung der Mitgliedschaft nach den Regeln der Satzung wieder zurückbezahlt.
 - Die satzungsmäßige Höchstbeteiligung nach § 37 Abs. 3 ist unabhängig davon und wird von Vorstand und Aufsichtsrat gesondert festgelegt.
 
@@ -39,7 +41,7 @@ Aktuell benötigen wir Anteile zu Finanzierung unseres ersten Projekts: die **PV
 - Deine **Anschrift** und dein **Geburtsdatum**
 - Die **IBAN** des Kontos, von dem die Einlage per SEPA-Lastschrift eingezogen werden darf
 - Die **Steueridentifikationsnummer** (Steuer-ID nach § 139b AO, die 11-stellige persönliche Nummer), so dass wir alle Meldungen zu Einnahmen effizient an die amtlichen Stellen melden können. Wenn nicht zur Hand, kann diese jederzeit nachgereicht werden. 
-- Die Anzahl Anteile, die du zeichnen möchtest (1 Anteil = 100 €, aktuell bis maximal 15 Anteile)
+- Die Anzahl Anteile, die du zeichnen möchtest (1 Anteil = 100 €, aktuell ein Anteil)
 
 ## Schritt 1 — Zeichnungs-Portal öffnen
 
@@ -75,7 +77,7 @@ Trage deine Daten ein:
 - Anschrift (Straße, PLZ, Ort)
 - Geburtsdatum
 - E-Mail-Adresse und Telefon
-- **Anzahl der Geschäftsanteile**, die du zeichnen möchtest
+- **Anzahl der Geschäftsanteile** (aktuell ein Anteil)
 - IBAN für den SEPA-Lastschrift-Einzug
 - die Steueridentifikationsnummer
 
@@ -108,7 +110,9 @@ In der Regel erfolgt die Vorstandsentscheidung innerhalb weniger Tage. Du bekomm
 
 # Weitere Anteile zeichnen
 
-Wenn du bereits Anteile gezeichnet hast und nun oder später zusätzliche Geschäftsanteile zeichnen möchtest, geht das mit der registrierten Mitgliedsnummer und Mailadresse direkt über CoopX — deine Adresse und Bankdaten sind dann schon hinterlegt, der Ablauf (Antrag → Vorstandsprüfung → Einzug) ist identisch.
+**Aktuell nehmen wir keine weiteren Anteile von bestehenden Mitgliedern an**, weil das Kapital für das erste Projekt beisammen ist. Sobald ein weiteres Projekt Kapital braucht, informieren wir alle Mitglieder.
+
+Dann geht das mit der registrierten Mitgliedsnummer und Mailadresse direkt über CoopX — deine Adresse und Bankdaten sind dann schon hinterlegt, der Ablauf (Antrag → Vorstandsprüfung → Einzug) ist identisch.
 
 **Formular für weitere Anteile**: [app.coopx.org/coops/Vl4zbqZRdprO/add-shares](https://app.coopx.org/coops/Vl4zbqZRdprO/add-shares)
 
