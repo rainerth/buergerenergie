@@ -19,7 +19,7 @@ draft: false
   class="float-left mr-3 mb-3"
 >}}
 
-Die *Bürgerenergie Bösingen-Herrenzimmern eG* ist am **19. Mai 2026** gegründet worden. 23 Gründerinnen und Gründer haben die Satzung einstimmig angenommen, darunter Bürgermeister Peter Schuster im Aufsichtsrat. Seit **15. Oktober 2026** ist die Genossenschaft im Genossenschaftsregister des Registergerichts Stuttgart unter **GnR 720329** eingetragen. Über **165 Gründungsmitglieder** tragen die Genossenschaft und zeichnen in Phase 1 die ersten Anteile.
+Die *Bürgerenergie Bösingen-Herrenzimmern eG* ist am **19. Mai 2026** gegründet worden. 23 Gründerinnen und Gründer haben die Satzung einstimmig angenommen, darunter Bürgermeister Peter Schuster im Aufsichtsrat. Seit **15. Oktober 2026** ist die Genossenschaft im Genossenschaftsregister des Registergerichts Stuttgart unter **GnR 720329** eingetragen. Inzwischen sind wir **115 Mitglieder** (Stand 30. November 2026), und die [Zeichnung von Anteilen](/mitmachen/zeichnung/) ist für alle offen.
 
 Unser Ziel: **Energieprojekte vor Ort, finanziert von den Bürgerinnen und Bürgern, mit Nutzen für die Gemeinde.**
 
@@ -42,16 +42,18 @@ Damit du weißt, wofür wir stehen — bevor du beitrittst.
 - **25. September 2026 — Antrag auf Eintragung eingereicht:** Der Vorstand hat den Antrag auf Eintragung ins Genossenschaftsregister über einen Notar beim Registergericht eingereicht, mit dem positiven Prüfungsgutachten des BWGV und allen weiteren Unterlagen. ([Details](/neuigkeiten/20260925_antrag_eintragung/))
 - **13. Oktober 2026 — Baubeginn Schulkomplex Bösingen:** Die Montage der PV-Anlage auf dem Schulkomplex startet. ([Details](/neuigkeiten/20261013_baustart_skb/))
 - **15. Oktober 2026 — Eintragung ins Genossenschaftsregister:** Registergericht Stuttgart, GnR 720329. Das „i.G." entfällt. ([Details](/neuigkeiten/20261105_eintragung_erfolgt/))
+- **November 2026 — Erste Zeichnungsphase:** Die Gründungsmitglieder zeichnen 1.233 Anteile, das sind 123.300 € Eigenkapital und rund 90 Prozent der Zielsumme für das erste Projekt.
+- **Anfang Dezember 2026 — Inbetriebnahme und Öffnung der Zeichnung:** Die PV-Anlage auf dem Schulkomplex Bösingen geht in Betrieb, und die [Zeichnung von Anteilen](/mitmachen/zeichnung/) ist für alle offen.
 
 ## Unser erstes Projekt: PV am Schulkomplex Bösingen
 
-Auf dem Dach des Schulkomplexes Bösingen entsteht die erste PV-Anlage der Genossenschaft: **rund 99 kWp Photovoltaik mit Batteriespeicher**, finanziert durch **Bürger-Einlagen und ergänzende Darlehen** — **ohne Investition der Gemeinde**. Die **Module liegen vollständig auf dem Dach**, am **22. November 2026** geht es mit der Elektronik weiter.
+Auf dem Dach des Schulkomplexes Bösingen steht die erste PV-Anlage der Genossenschaft: **rund 99 kWp Photovoltaik mit einer Batterie von 48 kWh**, finanziert durch **Bürger-Einlagen und ergänzende Darlehen** — **ohne Investition der Gemeinde**. Die Anlage ist fertig und geht **Anfang Dezember 2026** in Betrieb.
 
 Der Strom vom Dach geht **direkt an Schule, Hallen und Lehrschwimmbecken**, nicht benötigte Mengen fließen ins öffentliche Netz.
 
 **Schritt für Schritt:** Jedes weitere Vorhaben baut auf den Erfahrungen des Schulkomplexes auf, so wächst die Genossenschaft solide und mit Augenmaß.
 
-> **Das Schulkomplex-Projekt ist in Umsetzung. Weitere Projekte sind in Vorbereitung.**
+> **Das Schulkomplex-Projekt geht in Betrieb. Weitere Projekte sind in Vorbereitung.**
 
 ## In Vorbereitung
 
@@ -77,22 +79,23 @@ Was du davon hast:
 # Jetzt ist der richtige Zeitpunkt
 
 {{< admonition type="tip" title="Jetzt Mitglied werden" >}}
-**Die Zeichnung von Anteilen hat begonnen** — zunächst für die **165 Gründungsmitglieder**: alle, die uns parallel zur Gründungsarbeit per Absichtserklärung ihren Wunsch mitgeteilt haben, dabei zu sein. Sie haben ihren persönlichen Zugang zum Zeichnungs-Portal per Mail bekommen und können **bis Ende November 2026** zeichnen (bis zu 1.500 € bzw. 15 Anteile à 100 €).
+**Die Zeichnung von Anteilen ist jetzt für alle offen.** Der Beitritt läuft digital über unser Mitgliederportal und ist in wenigen Minuten erledigt.
 
-**Ab Anfang Dezember 2026** öffnet sich die Zeichnung für alle weiteren Interessierten — der Zugang wird dann hier auf dieser Seite freigeschaltet.
+**[Zur Anleitung und zum Anmeldeformular](/mitmachen/zeichnung/)**
 {{< /admonition >}}
 
 ---
 
 ## Mitglied werden {#mitglied-werden}
 
-Die Mitgliedschaft entsteht durch Beitritt und die Zeichnung von Anteilen (ab 100 € je Anteil). Das läuft in drei Phasen:
+Die Mitgliedschaft entsteht durch Beitritt und die Zeichnung von Anteilen (100 € je Anteil).
 
-- **Phase 1 — bis 30. November 2026:** Zeichnung für die **165 Gründungsmitglieder**. Als Gründungsmitglied zählt, wer uns in der Zeit vor der Eintragung per Absichtserklärung seinen Wunsch mitgeteilt hat, dabei zu sein. Diese Personen haben ihren persönlichen Zugang zum Zeichnungs-Portal per Mail bekommen.
-- **Phase 2 — ab Anfang Dezember 2026:** Öffnung der Zeichnung für alle weiteren Interessierten, Deckel 5.000 € je Mitglied. Der Zugang wird dann hier auf dieser Seite freigeschaltet.
-- **Phase 3:** Danach bleibt die Zeichnungsmöglichkeit mit einem Anteil je Neumitglied offen.
+- **Erste Zeichnungsphase, November 2026:** Sie richtete sich an die Gründungsmitglieder, die uns vor der Eintragung per Absichtserklärung ihren Wunsch mitgeteilt hatten, dabei zu sein. Sie ist so gut wie abgeschlossen.
+- **Seit Anfang Dezember 2026:** Die Zeichnung ist für alle weiteren Interessierten offen. Wie viele Anteile je Mitglied möglich sind, richtet sich nach dem Kapitalbedarf unserer Projekte.
 
-**Du möchtest in Phase 2 dabei sein?** Schreib uns an [info@buergerenergie-bhz.de](mailto:info@buergerenergie-bhz.de) oder ruf an unter **07404 910385** — wir melden uns, sobald das Portal für alle offen ist.
+Die Anteile sind kein Beitrag, sondern eine Einlage: Sie wird über eine Dividende verzinst, über deren Höhe die Generalversammlung jährlich entscheidet, und bei einer Kündigung der Mitgliedschaft nach den Regeln der Satzung wieder zurückbezahlt.
+
+**So geht es:** [Schritt-für-Schritt-Anleitung und Anmeldeformular](/mitmachen/zeichnung/). Wer lieber auf Papier beitritt, findet dort auch die [Beitrittserklärung als PDF](/pdf/BEG_Beitrittserklaerung.pdf). Fragen beantworten wir gern per Mail an [info@buergerenergie-bhz.de](mailto:info@buergerenergie-bhz.de) oder telefonisch unter **07404 910385**.
 
 ---
 

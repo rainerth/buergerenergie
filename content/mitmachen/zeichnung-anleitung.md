@@ -10,10 +10,10 @@ featured: false
 tags: ["CoopX", "Zeichnung", "Mitgliedschaft", "Beitritt"]
 categories: ["Mitmachen"]
 author: "Vorstand"
-description: "Anleitung zum digitalen Beitritt zur Bürgerenergie Bösingen-Herrenzimmern eG über das CoopX-Portal. Vorerst nur über direkten Link erreichbar — nicht in der Navigation."
+description: "Anleitung zum digitalen Beitritt zur Bürgerenergie Bösingen-Herrenzimmern eG über das CoopX-Portal."
 sitemap:
   disable: false
-robotsNoIndex: true
+robotsNoIndex: false
 ---
 
 _Wir haben uns im Vorstand für die Anrede mit „Du" entschieden. Das soll das unkomplizierte Miteinander unter den Mitgliedern unterstreichen. In der direkten Ansprache verwenden wir Du oder Sie gemäß den gesellschaftlich etablierten Gepflogenheiten. Wir hoffen, damit allzeit den richtigen Ton zu treffen._
@@ -29,7 +29,8 @@ Aktuell benötigen wir Anteile zu Finanzierung unseres ersten Projekts: die **PV
 
 - **Ein Geschäftsanteil beträgt 100 €** (§ 37 Abs. 1 unserer Satzung).
 - Du kannst mehrere Anteile auf einmal zeichnen. Später lassen sich jederzeit weitere Anteile dazu zeichnen.
-- Für die **erste Zeichnungsrunde unter den Gründungsmitgliedern** hat der Vorstand einen Deckel von **1.500 € je Mitglied** (= 15 Anteile) beschlossen. So kommen in dieser Phase möglichst viele Gründungsmitglieder zum Zug. Falls die Zielsumme nicht erreicht wird, öffnen wir den Deckel in einer zweiten Phase auf bis zu 5.000 €.
+- Aktuell kannst du **bis zu 15 Anteile (1.500 €)** zeichnen. Wie viele Anteile je Mitglied möglich sind, richtet sich nach dem Kapitalbedarf unserer Projekte. Unser Ziel ist, dass möglichst viele Bürgerinnen und Bürger dabei sind.
+- Die Anteile sind **kein Beitrag, sondern eine Einlage**. Sie wird über eine Dividende verzinst, über deren Höhe die Generalversammlung jährlich entscheidet, und bei einer Kündigung der Mitgliedschaft nach den Regeln der Satzung wieder zurückbezahlt.
 - Die satzungsmäßige Höchstbeteiligung nach § 37 Abs. 3 ist unabhängig davon und wird von Vorstand und Aufsichtsrat gesondert festgelegt.
 
 ## Was du vorab bereithalten solltest
@@ -38,7 +39,7 @@ Aktuell benötigen wir Anteile zu Finanzierung unseres ersten Projekts: die **PV
 - Deine **Anschrift** und dein **Geburtsdatum**
 - Die **IBAN** des Kontos, von dem die Einlage per SEPA-Lastschrift eingezogen werden darf
 - Die **Steueridentifikationsnummer** (Steuer-ID nach § 139b AO, die 11-stellige persönliche Nummer), so dass wir alle Meldungen zu Einnahmen effizient an die amtlichen Stellen melden können. Wenn nicht zur Hand, kann diese jederzeit nachgereicht werden. 
-- Die Anzahl Anteile, die du zeichnen möchtest (1 Anteil = 100 €, Phase 1 bis maximal 15 Anteile)
+- Die Anzahl Anteile, die du zeichnen möchtest (1 Anteil = 100 €, aktuell bis maximal 15 Anteile)
 
 ## Schritt 1 — Zeichnungs-Portal öffnen
 
@@ -117,7 +118,7 @@ Wenn du bereits Anteile gezeichnet hast und nun oder später zusätzliche Gesch�
 
 # Lieber auf Papier?
 
-Wenn du den Beitritt oder eine Nachzeichnung lieber schriftlich auf Papier erklären möchtest, fordere das Druckformular per Mail an `info@buergerenergie-bhz.de` an oder [lade die Vorlage direkt hier herunter](https://app.coopx.org/coops/Vl4zbqZRdprO/documents/print-forms/registration/person). Schicke es ausgefüllt zurück und wir tragen deinen Antrag im Portal ein. Der weitere Ablauf (Vorstandsprüfung, Einzug, Verzeichnis) ist identisch zum digitalen Weg.
+Wenn du den Beitritt oder eine Nachzeichnung lieber schriftlich auf Papier erklären möchtest, fordere das Druckformular per Mail an `info@buergerenergie-bhz.de` an oder [lade die Beitrittserklärung als PDF herunter](/pdf/BEG_Beitrittserklaerung.pdf). Schicke es ausgefüllt zurück und wir tragen deinen Antrag im Portal ein. Der weitere Ablauf (Vorstandsprüfung, Einzug, Verzeichnis) ist identisch zum digitalen Weg.
 
 ## Fragen?
 
