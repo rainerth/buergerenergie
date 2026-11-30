@@ -19,7 +19,7 @@ draft: false
   class="float-left mr-3 mb-3"
 >}}
 
-Die *Bürgerenergie Bösingen-Herrenzimmern eG* ist am **19. Mai 2026** gegründet worden. 23 Gründerinnen und Gründer haben die Satzung einstimmig angenommen, darunter Bürgermeister Peter Schuster im Aufsichtsrat. Seit **15. Oktober 2026** ist die Genossenschaft im Genossenschaftsregister des Registergerichts Stuttgart unter **GnR 720329** eingetragen. Inzwischen sind wir **115 Mitglieder** (Stand 30. November 2026), und die [Zeichnung von Anteilen](/mitmachen/zeichnung/) ist für alle offen.
+Die *Bürgerenergie Bösingen-Herrenzimmern eG* ist am **19. Mai 2026** gegründet worden. 23 Gründerinnen und Gründer haben die Satzung einstimmig angenommen, darunter Bürgermeister Peter Schuster im Aufsichtsrat. Seit **15. Oktober 2026** ist die Genossenschaft im Genossenschaftsregister des Registergerichts Stuttgart unter **GnR 720329** eingetragen. Inzwischen sind wir **122 Mitglieder** (Stand 30. November 2026), und die [Zeichnung von Anteilen](/mitmachen/zeichnung/) ist für alle offen.
 
 Unser Ziel: **Energieprojekte vor Ort, finanziert von den Bürgerinnen und Bürgern, mit Nutzen für die Gemeinde.**
 
@@ -42,7 +42,7 @@ Damit du weißt, wofür wir stehen — bevor du beitrittst.
 - **25. September 2026 — Antrag auf Eintragung eingereicht:** Der Vorstand hat den Antrag auf Eintragung ins Genossenschaftsregister über einen Notar beim Registergericht eingereicht, mit dem positiven Prüfungsgutachten des BWGV und allen weiteren Unterlagen. ([Details](/neuigkeiten/20260925_antrag_eintragung/))
 - **13. Oktober 2026 — Baubeginn Schulkomplex Bösingen:** Die Montage der PV-Anlage auf dem Schulkomplex startet. ([Details](/neuigkeiten/20261013_baustart_skb/))
 - **15. Oktober 2026 — Eintragung ins Genossenschaftsregister:** Registergericht Stuttgart, GnR 720329. Das „i.G." entfällt. ([Details](/neuigkeiten/20261105_eintragung_erfolgt/))
-- **November 2026 — Erste Zeichnungsphase:** Die Gründungsmitglieder zeichnen 1.233 Anteile, das sind 123.300 € Eigenkapital und rund 90 Prozent der Zielsumme für das erste Projekt.
+- **November 2026 — Erste Zeichnungsphase:** Die Gründungsmitglieder zeichnen 1.283 Anteile, das sind 128.300 € Eigenkapital und rund 95 Prozent der Zielsumme für das erste Projekt.
 - **Anfang Dezember 2026 — Inbetriebnahme und Öffnung der Zeichnung:** Die PV-Anlage auf dem Schulkomplex Bösingen geht in Betrieb, und die [Zeichnung von Anteilen](/mitmachen/zeichnung/) ist für alle offen.
 
 ## Unser erstes Projekt: PV am Schulkomplex Bösingen
