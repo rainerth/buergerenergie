@@ -24,13 +24,6 @@ draft: false
   caption="Die fertige PV-Anlage auf dem Schulkomplex Bösingen. Luftaufnahme: Armin Rötzer."
 >}}
 
-{{< optimized-image
-  name="2026-10_SKB_Boesingen_PV_Visualisierung.png"
-  width="900"
-  alt="Visualisierung der geplanten PV-Anlage auf dem Schulkomplex Bösingen (Luftbild)"
-  caption="Visualisierung der geplanten PV-Anlage auf den Dachflächen des Schulkomplexes Bösingen."
->}}
-
 ## Die Fakten im Überblick
 
 | | |
