@@ -18,6 +18,13 @@ draft: false
 **Unser erstes konkretes Projekt:** Eine Photovoltaik-Anlage mit rund **99 kWp Leistung** und einem **Batteriespeicher** auf dem Dach des Schulkomplexes Bösingen. Finanziert von den Bürgerinnen und Bürgern aus Bösingen und Herrenzimmern.
 
 {{< optimized-image
+  name="2026-12_SKB_Boesingen_PV_Luftbild.jpg"
+  width="900"
+  alt="Luftbild der fertigen PV-Anlage auf dem Schulkomplex Bösingen"
+  caption="Die fertige PV-Anlage auf dem Schulkomplex Bösingen. Luftaufnahme: Armin Rötzer."
+>}}
+
+{{< optimized-image
   name="2026-10_SKB_Boesingen_PV_Visualisierung.png"
   width="900"
   alt="Visualisierung der geplanten PV-Anlage auf dem Schulkomplex Bösingen (Luftbild)"

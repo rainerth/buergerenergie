@@ -49,6 +49,13 @@ Damit du weißt, wofür wir stehen — bevor du beitrittst.
 
 Auf dem Dach des Schulkomplexes Bösingen steht die erste PV-Anlage der Genossenschaft: **rund 99 kWp Photovoltaik mit einer Batterie von 48 kWh**, finanziert durch **Bürger-Einlagen und ergänzende Darlehen** — **ohne Investition der Gemeinde**. Die Anlage ist fertig und geht **Anfang Dezember 2026** in Betrieb.
 
+{{< optimized-image
+  name="2026-12_SKB_Boesingen_PV_Luftbild.jpg"
+  width="900"
+  alt="Luftbild der fertigen PV-Anlage auf dem Schulkomplex Bösingen"
+  caption="Die fertige PV-Anlage auf dem Schulkomplex Bösingen. Luftaufnahme: Armin Rötzer."
+>}}
+
 Der Strom vom Dach geht **direkt an Schule, Hallen und Lehrschwimmbecken**, nicht benötigte Mengen fließen ins öffentliche Netz.
 
 **Schritt für Schritt:** Jedes weitere Vorhaben baut auf den Erfahrungen des Schulkomplexes auf, so wächst die Genossenschaft solide und mit Augenmaß.
