@@ -1,6 +1,6 @@
 ---
 title: "Zeichnungsziel erreicht"
-subtitle: "134 Mitglieder bringen über 135.000 € für unsere erste PV-Anlage auf"
+subtitle: "137 Mitglieder bringen über 135.000 € für unsere erste PV-Anlage auf"
 date: 2026-12-01T00:00:00+01:00
 draft: false
 featured: false
@@ -10,7 +10,7 @@ author: "Vorstand"
 description: "Am 30. November 2026 war das Zeichnungsziel von 135.000 € für die PV-Anlage auf dem Schulkomplex Bösingen erreicht. Neue Mitglieder sind weiterhin willkommen, bis zum nächsten Projekt mit einem Anteil."
 ---
 
-Das Eigenkapital für unser erstes Projekt ist beisammen: Am **30. November 2026** haben **134 Mitglieder** zusammen Anteile für **über 135.000 €** gezeichnet. Eingeplant haben wir für die PV-Anlage auf dem Schulkomplex Bösingen 135.000 €.
+Das Eigenkapital für unser erstes Projekt ist beisammen: Am **30. November 2026** war das Zeichnungsziel erreicht. Stand 1. Dezember haben **137 Mitglieder** zusammen Anteile für **über 135.000 €** gezeichnet. Eingeplant haben wir für die PV-Anlage auf dem Schulkomplex Bösingen 135.000 €.
 
 <!--more-->
 
