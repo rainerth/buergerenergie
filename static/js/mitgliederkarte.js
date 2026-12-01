@@ -1,5 +1,6 @@
 /* BEG-Mitgliederkarte — Leaflet-Setup
- * Lädt /data/mitgliederkarte.geojson und rendert Pins mit MarkerCluster.
+ * Lädt /data/mitgliederkarte.geojson und rendert jeden Eintrag als eigenen Pin
+ * (bewusst ohne Clustering, damit die Lage ohne Zoomen sichtbar ist).
  * Filter nach Stadium, Suche nach Name/Mitgliedsnummer.
  */
 (function () {
@@ -84,7 +85,7 @@
         const p = feature.properties;
         const isMitglied = p.stadium === 'Mitglied';
         const [lon, lat] = feature.geometry.coordinates;
-        const size = 28;
+        const size = 20;
         const cls = isMitglied ? 'mk-marker-mitglied' : 'mk-marker-bewerber';
         const icon = L.divIcon({
             className: '',
@@ -106,8 +107,10 @@
         const ortsteil = p.ortsteil
             ? ` · ${escape(p.ortsteil)}`
             : '';
-        const accuracyHint = p.geocode_accuracy !== 'house'
-            ? `<div class="mk-popup-row" style="color:#999;font-size:0.85em"><em>Position: nur ${p.geocode_accuracy === 'street' ? 'Straße' : 'Stadt'}</em></div>`
+        const accLabel = { street: 'nur Straße (Hausnummer fehlt in OpenStreetMap)',
+                           city: 'nur Ort', estimated: 'geschätzt' }[p.geocode_accuracy];
+        const accuracyHint = accLabel
+            ? `<div class="mk-popup-row" style="color:#999;font-size:0.85em"><em>Position: ${accLabel}</em></div>`
             : '';
         return `
           <h4>Nr. ${escape(p.mitgliedsnummer)} — ${escape(p.name)}</h4>
@@ -206,13 +209,7 @@
             attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a>-Mitwirkende',
         }).addTo(state.map);
 
-        state.cluster = L.markerClusterGroup({
-            maxClusterRadius: 40,
-            spiderfyOnMaxZoom: true,
-            showCoverageOnHover: false,
-            spiderfyDistanceMultiplier: 1.5,
-            disableClusteringAtZoom: 18,
-        });
+        state.cluster = L.layerGroup();
         state.map.addLayer(state.cluster);
 
         for (const feature of geojson.features) {
