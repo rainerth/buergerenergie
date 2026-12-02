@@ -14,7 +14,7 @@ draft: false
 <div style="background:linear-gradient(135deg,#2763a5 0%,#3f8fd0 55%,#f2b233 130%);color:#fff;border-radius:12px;padding:26px 28px;box-shadow:0 4px 14px rgba(0,0,0,.18);text-align:center;">
 <div style="font-size:14px;letter-spacing:.12em;text-transform:uppercase;opacity:.9;">30. November 2026</div>
 <div style="font-size:34px;font-weight:700;line-height:1.2;margin:.3rem 0 .5rem 0;">☀️ Zeichnungsziel erreicht!</div>
-<div style="font-size:19px;line-height:1.45;"><strong>137 Mitglieder</strong> haben über <strong>135.000 €</strong> für unsere erste PV-Anlage gezeichnet. Danke!</div>
+<div style="font-size:19px;line-height:1.45;"><strong>145 Mitglieder</strong> haben über <strong>135.000 €</strong> für unsere erste PV-Anlage gezeichnet. Danke!</div>
 <div style="font-size:16px;margin-top:.6rem;opacity:.95;">Neue Mitglieder sind weiterhin willkommen, bis zum nächsten Projekt mit einem Anteil. <span style="text-decoration:underline;">Mehr erfahren</span></div>
 </div>
 </a>
@@ -28,7 +28,7 @@ draft: false
   class="float-left mr-3 mb-3"
 >}}
 
-Die *Bürgerenergie Bösingen-Herrenzimmern eG* ist am **19. Mai 2026** gegründet worden. 23 Gründerinnen und Gründer haben die Satzung einstimmig angenommen, darunter Bürgermeister Peter Schuster im Aufsichtsrat. Seit **15. Oktober 2026** ist die Genossenschaft im Genossenschaftsregister des Registergerichts Stuttgart unter **GnR 720329** eingetragen. Inzwischen sind wir **137 Mitglieder** (Stand 1. Dezember 2026), und das [Zeichnungsziel von 135.000 € für unser erstes Projekt ist erreicht](/neuigkeiten/20261201_zeichnungsziel_erreicht/).
+Die *Bürgerenergie Bösingen-Herrenzimmern eG* ist am **19. Mai 2026** gegründet worden. 23 Gründerinnen und Gründer haben die Satzung einstimmig angenommen, darunter Bürgermeister Peter Schuster im Aufsichtsrat. Seit **15. Oktober 2026** ist die Genossenschaft im Genossenschaftsregister des Registergerichts Stuttgart unter **GnR 720329** eingetragen. Inzwischen sind wir **145 Mitglieder** (Stand 2. Dezember 2026), und das [Zeichnungsziel von 135.000 € für unser erstes Projekt ist erreicht](/neuigkeiten/20261201_zeichnungsziel_erreicht/).
 
 Unser Ziel: **Energieprojekte vor Ort, finanziert von den Bürgerinnen und Bürgern, mit Nutzen für die Gemeinde.**
 
@@ -51,7 +51,7 @@ Damit du weißt, wofür wir stehen — bevor du beitrittst.
 - **25. September 2026 — Antrag auf Eintragung eingereicht:** Der Vorstand hat den Antrag auf Eintragung ins Genossenschaftsregister über einen Notar beim Registergericht eingereicht, mit dem positiven Prüfungsgutachten des BWGV und allen weiteren Unterlagen. ([Details](/neuigkeiten/20260925_antrag_eintragung/))
 - **13. Oktober 2026 — Baubeginn Schulkomplex Bösingen:** Die Montage der PV-Anlage auf dem Schulkomplex startet. ([Details](/neuigkeiten/20261013_baustart_skb/))
 - **15. Oktober 2026 — Eintragung ins Genossenschaftsregister:** Registergericht Stuttgart, GnR 720329. Das „i.G." entfällt. ([Details](/neuigkeiten/20261105_eintragung_erfolgt/))
-- **30. November 2026 — Zeichnungsziel erreicht:** Das Eigenkapital für das erste Projekt ist beisammen. Stand 1. Dezember haben 137 Mitglieder zusammen Anteile für über 135.000 € gezeichnet. ([Details](/neuigkeiten/20261201_zeichnungsziel_erreicht/))
+- **30. November 2026 — Zeichnungsziel erreicht:** Das Eigenkapital für das erste Projekt ist beisammen. Stand 2. Dezember haben 145 Mitglieder zusammen Anteile für über 135.000 € gezeichnet. ([Details](/neuigkeiten/20261201_zeichnungsziel_erreicht/))
 - **Anfang Dezember 2026 — Inbetriebnahme:** Die PV-Anlage auf dem Schulkomplex Bösingen geht in Betrieb. Neue Mitglieder sind weiterhin willkommen, [bis zum nächsten Projekt mit einem Anteil](/mitmachen/zeichnung/).
 
 ## Unser erstes Projekt: PV am Schulkomplex Bösingen

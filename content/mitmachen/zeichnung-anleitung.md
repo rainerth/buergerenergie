@@ -25,7 +25,7 @@ Die Zeichnung von Geschäftsanteilen an der **Bürgerenergie Bösingen-Herrenzim
 
 ## Wie viele Anteile kannst du zeichnen?
 
-Das Zeichnungsziel für unser erstes Projekt ist erreicht: Für die **PV-Anlage mit Batteriespeicher auf der Schule** im Ortsteil Bösingen haben wir mit Nebenkosten und Mehrwertsteuer, die wir wieder zurückerstattet bekommen, 135.000 € an Kapital eingeplant. Am 30. November 2026 war diese Summe erreicht. Stand 1. Dezember haben 137 Mitglieder zusammen mehr als diese Summe gezeichnet. Vielen Dank an alle, die dabei sind!
+Das Zeichnungsziel für unser erstes Projekt ist erreicht: Für die **PV-Anlage mit Batteriespeicher auf der Schule** im Ortsteil Bösingen haben wir mit Nebenkosten und Mehrwertsteuer, die wir wieder zurückerstattet bekommen, 135.000 € an Kapital eingeplant. Am 30. November 2026 war diese Summe erreicht. Stand 2. Dezember haben 145 Mitglieder zusammen mehr als diese Summe gezeichnet. Vielen Dank an alle, die dabei sind!
 
 Wir freuen uns weiterhin über jedes neue Mitglied. Weil das Kapital für das erste Projekt beisammen ist, können wir bis zum nächsten Projekt aber nur Zeichnungen mit **einem Anteil** annehmen.
 
