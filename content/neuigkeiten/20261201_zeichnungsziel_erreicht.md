@@ -1,6 +1,6 @@
 ---
 title: "Zeichnungsziel erreicht"
-subtitle: "145 Mitglieder bringen über 135.000 € für unsere erste PV-Anlage auf"
+subtitle: "150 Mitglieder bringen über 135.000 € für unsere erste PV-Anlage auf"
 date: 2026-12-01T00:00:00+01:00
 draft: false
 featured: false
@@ -10,7 +10,7 @@ author: "Vorstand"
 description: "Am 30. November 2026 war das Zeichnungsziel von 135.000 € für die PV-Anlage auf dem Schulkomplex Bösingen erreicht. Neue Mitglieder sind weiterhin willkommen, bis zum nächsten Projekt mit einem Anteil."
 ---
 
-Das Eigenkapital für unser erstes Projekt ist beisammen: Am **30. November 2026** war das Zeichnungsziel erreicht. Stand 2. Dezember haben **145 Mitglieder** zusammen Anteile für **über 135.000 €** gezeichnet. Eingeplant haben wir für die PV-Anlage auf dem Schulkomplex Bösingen 135.000 €.
+Das Eigenkapital für unser erstes Projekt ist beisammen: Am **30. November 2026** war das Zeichnungsziel erreicht. Stand 20. Dezember haben **150 Mitglieder** zusammen Anteile für **über 135.000 €** gezeichnet. Eingeplant haben wir für die PV-Anlage auf dem Schulkomplex Bösingen 135.000 €.
 
 <!--more-->
 
@@ -27,9 +27,9 @@ Mitte November haben wir die erste Zeichnungsphase eröffnet. Sie richtete sich 
 
 Vielen Dank an alle, die für dieses erste Projekt gezeichnet haben und als Gründungsmitglied ordentlich Schub in die junge Genossenschaft bringen!
 
-## Die Anlage geht in Betrieb
+## Die Anlage ist in Betrieb
 
-Die Anlage mit 99 kWp und einer Batterie von 48 kWh ist fertig und geht Anfang Dezember in Betrieb. Mehr dazu auf der [Projektseite](/projekte/skb-boesingen/).
+Die Anlage mit 99 kWp und einer Batterie von 48 kWh ist seit 12. Dezember 2026 in Betrieb. Mehr dazu auf der [Projektseite](/projekte/skb-boesingen/).
 
 ## Noch nicht dabei?
 

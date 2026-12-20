@@ -3,7 +3,7 @@ layout: page
 show_sidebar: true
 title: PV auf dem Schulkomplex Bösingen
 subtitle: "99 kWp Photovoltaik mit Batteriespeicher — unser erstes Bürgerenergie-Projekt"
-description: Das erste konkrete BEG-Projekt — Photovoltaik auf dem Dach des Schulkomplexes Bösingen mit rund 99 kWp Leistung und Batteriespeicher. Baubeginn Oktober 2026.
+description: Das erste konkrete BEG-Projekt — Photovoltaik auf dem Dach des Schulkomplexes Bösingen mit rund 99 kWp Leistung und Batteriespeicher. In Betrieb seit Dezember 2026.
 tags: ["SKB", "Schulkomplex", "Bösingen", "Photovoltaik", "Projekt"]
 categories: ["Projekte"]
 aliases:
@@ -32,6 +32,7 @@ draft: false
 | **Leistung** | ca. 99 kWp (knapp unter der 100-kWp-Schwelle, bewusst gewählt wegen der günstigeren regulatorischen Rahmenbedingungen) |
 | **Speicher** | Batteriespeicher zur Erhöhung des Eigenverbrauchs und als Flexibilitätsreserve |
 | **Baubeginn** | Oktober 2026 |
+| **Inbetriebnahme** | 12. Dezember 2026 |
 | **Finanzierung** | zu 100 % über Bürgerkapital |
 
 ## Warum dieses Projekt?
