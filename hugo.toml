@@ -1,5 +1,5 @@
 baseURL = 'https://www.buergerenergie-bhz.de'
-languageCode = 'de'
+locale = 'de'
 title = 'Bürgerenergie Bösingen-Herrenzimmern eG'
 theme = 'hugo-theme-cleanwhite'
 copyright = 'Bürgerenergie Bösingen-Herrenzimmern eG'

@@ -17,7 +17,7 @@ else
 fi
 
 # -----------------------------------------------------------------------------
-# Mitgliederkarte: GeoJSON-Symlink
+# Mitgliederkarte: GeoJSON-Kopie
 # -----------------------------------------------------------------------------
 mkdir -p static/data
 GEOJSON_TARGET="static/data/mitgliederkarte.geojson"
@@ -26,8 +26,9 @@ GEOJSON_TARGET="static/data/mitgliederkarte.geojson"
 [ -f "$GEOJSON_TARGET" ] && rm "$GEOJSON_TARGET"
 
 if [ -n "${GEOJSON_SOURCE_PATH:-}" ] && [ -f "$GEOJSON_SOURCE_PATH" ]; then
-    ln -s "$(realpath "$GEOJSON_SOURCE_PATH")" "$GEOJSON_TARGET"
-    echo "🗺️  Mitgliederkarte-Symlink: $GEOJSON_TARGET -> $GEOJSON_SOURCE_PATH"
+    # Kopie statt Symlink: Hugo >= 0.173 uebernimmt keine Symlinks aus static/
+    cp "$(realpath "$GEOJSON_SOURCE_PATH")" "$GEOJSON_TARGET"
+    echo "🗺️  Mitgliederkarte kopiert: $GEOJSON_SOURCE_PATH -> $GEOJSON_TARGET"
 else
     echo "⚠️  Keine Mitgliederkarte-GeoJSON gefunden (GEOJSON_SOURCE_PATH=${GEOJSON_SOURCE_PATH:-unset})."
     echo "    Karte wird leer angezeigt, Build läuft trotzdem durch."
