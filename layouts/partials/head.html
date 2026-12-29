@@ -1,125 +1,63 @@
-<head>
-    <meta charset="utf-8">
-    <meta http-equiv="X-UA-Compatible" content="IE=edge">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    {{ if .Params.unlisted }}<meta name="robots" content="noindex,nofollow">{{ end }}
-
-    <!-- Hero Image Preload für bessere Performance -->
-    {{ if .IsHome }}
-    <link rel="preload" as="image" href="{{ .Site.Params.header_image | relURL }}" type="image/webp">
-    {{ else if .Params.image }}
-    <link rel="preload" as="image" href="{{ .Params.image | relURL }}" type="image/webp">
-    {{ end }}
-
-    <!-- start ogp -->
-    <meta property="og:site_name" content="{{ .Site.Title }}">
-    <meta property="og:type" content="article">
-
-    {{ if .Params.featured_image }}
-      {{ $img := resources.Get .Params.featured_image }}
-      {{ if $img }}
-        {{ $resized := $img.Fit "1200x630 jpg" }}
-        <meta property="og:image" content="{{ $resized.Permalink }}">
-        <meta property="twitter:image" content="{{ $resized.Permalink }}" />
-      {{ end }}
-    {{ else if .Params.thumbnail }}
-    <meta property="og:image" content="{{ .Params.thumbnail | absURL }}">
-    <meta property="twitter:image" content="{{ .Params.thumbnail | absURL }}" />
-    {{ else if .Params.image }}
-    <meta property="og:image" content="{{ .Params.image }}">
-    <meta property="twitter:image" content="{{ .Params.image }}" />
-    {{ end }}
-
-    {{ if .Params.title }}
-    <meta name="title" content="{{ .Params.title }}" />
-    <meta property="og:title" content="{{ .Params.title }}" />
-    <meta property="twitter:title" content="{{ .Params.title }}" />
-    {{ else }}
-    <meta name="title" content="{{ .Site.Params.title }}" />
-    <meta property="og:title" content="{{ .Site.Params.title }}" />
-    <meta property="twitter:title" content="{{ .Site.Params.title }}" />
-    {{ end }}
-
-    {{ if .Params.description }}
-    <meta name="description" content="{{ .Params.description }}">
-    <meta property="og:description" content="{{ .Params.description }}" />
-    <meta property="twitter:description" content="{{ .Params.description }}" />
-    {{ else }}
-    <meta name="description" content="{{ .Site.Params.description }}">
-    <meta property="og:description" content="{{ .Site.Params.description }}" />
-    <meta property="twitter:description" content="{{ .Site.Params.description }}" />
-    {{ end }}
-
-    <meta property="twitter:card" content="summary_large_image" />
-    <!-- end ogp -->
-
-    <meta name="keyword"  content="{{ .Site.Params.keyword }}">
-
-    <title>{{ if .Title }}{{ .Title }} | {{ .Site.Params.SEOTitle }}{{ else }}{{ .Site.Params.SEOTitle }}{{ end }}</title>
-
-    <link rel="canonical" href="{{ .Permalink }}">
-
-    <!-- Mastodon Verifizierung -->
-    <link rel="me" href="https://geno.social/@buergerenergie_bhz">
-    <link rel="me" href="https://sueden.social/@rainerth">
-
-    {{ if .Site.Params.disqus_proxy }}
-    <link rel="stylesheet" href="{{ "css/iDisqus.min.css" | relURL }}"/>
-    {{ end }}
-
-    <!-- Bootstrap Core CSS -->
-    <link rel="stylesheet" href="{{ "css/bootstrap.min.css" | relURL }}">
-
-    <!-- Clean White theme CSS -->
-    <link rel="stylesheet" href="{{ "css/hugo-theme-cleanwhite.min.css" | relURL }}">
-
-    <!-- zangshang CSS -->
-    <link rel="stylesheet" href="{{ "css/zanshang.css" | relURL }}">
-
-    <!-- Custom Fonts -->
-    <link rel="stylesheet" href="{{ "css/font-awesome.all.min.css" | relURL }}">
-
-    <!--  Custom CSS  -->
-    {{ range .Site.Params.custom_css -}}
-    <link rel="stylesheet" href="{{ . | absURL }}">
-    {{- end }}
-
-    <!-- Favicons -->
-	<link rel="icon" href="/favicon.ico" type="image/x-icon">
-
-	<!-- PNG-Favicons für moderne Browser -->
-	<link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
-	<link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
-	<link rel="icon" type="image/png" sizes="48x48" href="/favicon-48x48.png">
-	<link rel="icon" type="image/png" sizes="64x64" href="/favicon-64x64.png">
-
-	<!-- Apple Touch Icon -->
-	<link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
-
-	<!-- Android / PWA Manifest -->
-	<link rel="manifest" href="/site.webmanifest">
-	<meta name="theme-color" content="#ffffff">
-
-	<!-- jQuery -->
-    <script src="{{ "js/jquery.min.js" | relURL }}"></script>
-
-    <!-- Bootstrap Core JavaScript -->
-    <script src="{{ "js/bootstrap.min.js" | relURL }}"></script>
-
-    <!-- Hux Theme JavaScript -->
-    <script src="{{ "js/hux-blog.min.js" | relURL }}"></script>
-
-    <!-- lazy load image JavaScript -->
-    <script src="{{ "js/lazysizes.min.js" | relURL }}"></script>
-
-    <!-- Custom JS -->
-    {{ range .Site.Params.custom_js }}
-    <script src="{{ . | absURL }}"></script>
-    {{ end }}
-
-</head>
-
-{{ if .Site.Config.Services.GoogleAnalytics.ID }}
-{{ template "_internal/google_analytics.html" . }}
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- /* Seitentitel: "seotitle" im Seitenkopf hat Vorrang vor "title". Wird er mit dem Namen zu lang, folgt die Kurzform. */ -}}
+{{- $t := .Params.seotitle | default .Title -}}
+{{- $titel := printf "%s | %s" $t site.Title -}}
+{{- if gt (strings.RuneCount $titel) 65 }}{{ $titel = printf "%s | Bürgerenergie Bösingen" $t }}{{ end -}}
+{{- if gt (strings.RuneCount $titel) 65 }}{{ $titel = $t }}{{ end -}}
+{{- if .IsHome }}{{ $titel = site.Params.SEOTitle }}{{ end -}}
+<title>{{ $titel }}</title>
+{{- $desc := .Description | default (cond .IsPage (.Summary | plainify | truncate 155) site.Params.SEODescription) -}}
+{{- $desc = $desc | plainify | truncate 158 -}}
+{{- /* Vorschaubild: featured_image der Seite (aus assets/ oder static/), sonst das Standardbild */ -}}
+{{- $ogimg := "img/og-default.jpg" | absURL -}}
+{{- with .Params.featured_image }}{{ $ogimg = . | absURL }}{{ with resources.Get (strings.TrimPrefix "/" .) }}{{ $ogimg = (.Fit "1200x630 jpg").Permalink }}{{ end }}{{ end -}}
+<meta name="description" content="{{ $desc }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:locale" content="de_DE">
+<meta name="twitter:card" content="summary_large_image">
+{{ if partial "noindex.html" . }}<meta name="robots" content="noindex, nofollow">{{ end }}
+<link rel="canonical" href="{{ .Permalink }}">
+<meta property="og:title" content="{{ if .IsHome }}{{ site.Title }}{{ else }}{{ $t }}{{ end }}">
+<meta property="og:type" content="{{ if .IsPage }}article{{ else }}website{{ end }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ $ogimg }}">
+{{ if and .IsPage (eq .Section "neuigkeiten") }}<meta property="article:published_time" content="{{ .Date.Format "2006-01-02T15:04:05-07:00" }}">{{ end }}
+<link rel="icon" type="image/png" sizes="32x32" href="{{ "favicon-32x32.png" | relURL }}">
+<link rel="icon" type="image/png" sizes="256x256" href="{{ "favicon-256x256.png" | relURL }}">
+<link rel="apple-touch-icon" href="{{ "apple-touch-icon.png" | relURL }}">
+<link rel="manifest" href="{{ "site.webmanifest" | relURL }}">
+<meta name="theme-color" content="#2763a5">
+{{ with site.Params.social.mastodon }}<link rel="me" href="{{ . }}">{{ end }}
+<link rel="me" href="https://sueden.social/@rainerth">
+{{ with site.Params.version }}<meta name="version" content="{{ . }}">{{ end }}
+{{- /* CSS: verkleinert, mit Stand als Kopfzeile und Pruefsumme im Dateinamen */ -}}
+{{- $kopf := printf "/*! buergerenergie-bhz.de Stylesheet | Stand %s | (c) %s */\n" (site.Params.versioncss | default "lokal") site.Title | resources.FromString "css/kopf.css" -}}
+{{ with slice $kopf (resources.Get "css/beg.css" | minify) | resources.Concat "css/beg.css" | fingerprint }}<link rel="stylesheet" href="{{ .RelPermalink }}">{{ end }}
+{{- /* Kopfbild: aus assets verkleinert, als WebP in zwei Groessen */ -}}
+{{ with resources.Get site.Params.hero_bild }}{{ $g := .Fill "1920x1080 webp q78" }}{{ $k := .Fill "900x900 webp q75" }}
+<link rel="preload" as="image" href="{{ $g.RelPermalink }}" media="(min-width: 701px)">
+<link rel="preload" as="image" href="{{ $k.RelPermalink }}" media="(max-width: 700px)">
+<style>.hero__bg{background-image:url('{{ $g.RelPermalink }}')}@media (max-width:700px){.hero__bg{background-image:url('{{ $k.RelPermalink }}')}}</style>
+{{ end }}
+{{ range .AlternativeOutputFormats }}<link rel="{{ .Rel }}" type="{{ .MediaType.Type }}" href="{{ .RelPermalink }}" title="{{ site.Title }}">
+{{ end }}
+{{ if and .IsPage (eq .Section "neuigkeiten") (not (partial "noindex.html" .)) }}
+<script type="application/ld+json">
+{{- dict "@context" "https://schema.org" "@type" "NewsArticle" "headline" .Title "datePublished" (.Date.Format "2006-01-02T15:04:05-07:00") "dateModified" (.Date.Format "2006-01-02T15:04:05-07:00") "description" $desc "author" (dict "@type" "Organization" "name" site.Title "url" site.BaseURL) "image" $ogimg "mainEntityOfPage" .Permalink "publisher" (dict "@type" "Organization" "name" site.Title "logo" (dict "@type" "ImageObject" "url" (site.Params.logo | absURL))) | jsonify | safeJS -}}
+</script>
+{{ end }}
+{{ if .IsHome }}
+<script type="application/ld+json">
+{{- dict "@context" "https://schema.org" "@type" "Organization" "name" site.Title "url" site.BaseURL "logo" (site.Params.logo | absURL) "description" site.Params.SEODescription "email" site.Params.social.email "address" (dict "@type" "PostalAddress" "addressLocality" "Bösingen" "postalCode" "78662" "addressCountry" "DE") "sameAs" (slice site.Params.social.mastodon site.Params.social.instagram) | jsonify | safeJS -}}
+</script>
+{{ end }}
+{{ if and (not .IsHome) (not (partial "noindex.html" .)) }}
+{{- $kr := slice (dict "@type" "ListItem" "position" 1 "name" "Start" "item" site.BaseURL) -}}
+{{- range .Ancestors.Reverse }}{{ if not .IsHome }}{{ $kr = $kr | append (dict "@type" "ListItem" "position" (add (len $kr) 1) "name" .LinkTitle "item" .Permalink) }}{{ end }}{{ end -}}
+{{- $kr = $kr | append (dict "@type" "ListItem" "position" (add (len $kr) 1) "name" .LinkTitle "item" .Permalink) -}}
+<script type="application/ld+json">
+{{- dict "@context" "https://schema.org" "@type" "BreadcrumbList" "itemListElement" $kr | jsonify | safeJS -}}
+</script>
 {{ end }}

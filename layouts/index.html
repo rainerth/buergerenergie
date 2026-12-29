@@ -1,133 +1,80 @@
-{{ define "main" }}
-<article>
-    <div class="container">
-        <!-- Featured News Section -->
-        {{ $featuredNews := where (where (where site.RegularPages "Section" "neuigkeiten") "Params.featured" true) "Params.unlisted" "ne" true }}
-        {{ if $featuredNews }}
-        <div class="row">
-            <div class="col-lg-10 col-lg-offset-1 col-md-10 col-md-offset-1 col-sm-12 col-xs-12">
-                <div class="featured-news-container">
-                    <h2 class="featured-news-title">
-                        <i class="fa fa-bullhorn"></i> Aktuelle Neuigkeiten
-                    </h2>
-                    {{ range first 2 (sort $featuredNews "Date" "desc") }}
-                    <div class="featured-news-item">
-                        <div class="featured-news-header">
-                            <h3>
-                                <a href="{{ .Permalink }}">{{ .Title }}</a>
-                            </h3>
-                            {{ with .Params.subtitle }}
-                            <p class="featured-news-subtitle">{{ . }}</p>
-                            {{ end }}
-                        </div>
-                        <div class="featured-news-meta">
-                            <span class="featured-news-date">
-                                <i class="fa fa-calendar"></i> {{ .Date.Format "02.01.2006" }}
-                            </span>
-                            {{ with .Params.author }}
-                            <span class="featured-news-author">
-                                <i class="fa fa-user"></i> {{ . }}
-                            </span>
-                            {{ end }}
-                        </div>
-                        {{ if .Params.description }}
-                        <div class="featured-news-summary">
-                            <p>{{ .Params.description }}</p>
-                        </div>
-                        {{ else }}
-                        <div class="featured-news-summary">
-                            <p>{{ .Summary | plainify | truncate 250 }}</p>
-                        </div>
-                        {{ end }}
-                        <div class="featured-news-link">
-                            <a href="{{ .Permalink }}" class="btn btn-primary">
-                                Weiterlesen <i class="fa fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    {{ end }}
-                </div>
-            </div>
-        </div>
-        {{ end }}
-
-        <!-- Featured Termine Section -->
-        {{ $featuredEvents := where (where (where site.RegularPages "Section" "termine") "Params.featured" true) "Params.unlisted" "ne" true }}
-        {{ if $featuredEvents }}
-        <div class="row">
-            <div class="col-lg-10 col-lg-offset-1 col-md-10 col-md-offset-1 col-sm-12 col-xs-12">
-                <div class="featured-events-container">
-                    <h2 class="featured-events-title">
-                        <i class="fa fa-calendar-check-o"></i> Wichtige Termine
-                    </h2>
-                    {{ range sort $featuredEvents "Date" "asc" }}
-                    <div class="featured-event">
-                        <div class="featured-event-header">
-                            <h3>
-                                <a href="{{ .Permalink }}">{{ .Title }}</a>
-                            </h3>
-                            {{ with .Params.subtitle }}
-                            <p class="featured-event-subtitle">{{ . }}</p>
-                            {{ end }}
-                        </div>
-                        <!-- Prüfe ob mehrere Termine vorhanden sind -->
-                        {{ if .Params.dates }}
-                        <div class="featured-event-dates-list">
-                            {{ range .Params.dates }}
-                            <div class="featured-event-meta">
-                                <span class="featured-event-date">
-                                    <i class="fa fa-calendar"></i> {{ .date }}
-                                </span>
-                                {{ with .location }}
-                                <span class="featured-event-location">
-                                    <i class="fa fa-map-marker"></i> {{ . }}
-                                </span>
-                                {{ end }}
-                            </div>
-                            {{ end }}
-                        </div>
-                        {{ else }}
-                        <!-- Einzelner Termin -->
-                        <div class="featured-event-meta">
-                            <span class="featured-event-date">
-                                <i class="fa fa-calendar"></i> {{ if or (ne (.Date.Hour) 0) (ne (.Date.Minute) 0) }}{{ .Date.Format "02.01.2006, 15:04 Uhr" }}{{ else }}{{ .Date.Format "02.01.2006" }}{{ end }}
-                            </span>
-                            {{ with .Params.location }}
-                            <span class="featured-event-location">
-                                <i class="fa fa-map-marker"></i> {{ . }}
-                            </span>
-                            {{ end }}
-                        </div>
-                        {{ end }}
-                        {{ if .Params.description }}
-                        <div class="featured-event-summary">
-                            <p>{{ .Params.description }}</p>
-                        </div>
-                        {{ else }}
-                        <div class="featured-event-summary">
-                            <p>{{ .Summary | plainify | truncate 200 }}</p>
-                        </div>
-                        {{ end }}
-                        <div class="featured-event-link">
-                            <a href="{{ .Permalink }}" class="btn btn-primary">
-                                Mehr erfahren <i class="fa fa-arrow-right"></i>
-                            </a>
-                        </div>
-                    </div>
-                    {{ end }}
-                </div>
-            </div>
-        </div>
-        {{ end }}
-
-        <div class="row">
-            <!-- Post Container -->
-            <div class="col-lg-8 col-lg-offset-1 col-md-8 col-md-offset-1 col-sm-12 col-xs-12 post-container">
-                {{ .Content }}
-            </div>
-
-            {{ partial "sidebar.html" . }}
-        </div>
+{{ define "header" }}
+<header class="hero">
+  <div class="hero__bg"></div>
+  <div class="container hero__content">
+    {{ with .Params.hero }}
+    <span class="tag hero__tag">{{ .etikett }}</span>
+    <h1 class="hero__title">{{ .zeile1 }}<br><em>{{ .zeile2 }}</em></h1>
+    <p class="hero__text">{{ .text }}</p>
+    {{ end }}
+    <div class="hero__actions">
+      <a class="btn btn--white" href="{{ "mitmachen/zeichnung/" | relURL }}">Mitglied werden</a>
+      <a class="btn btn--ghost" href="{{ "projekte/skb-boesingen/" | relURL }}">{{ partial "icon.html" "sonne" }} Unser erstes Projekt</a>
     </div>
-</article>
+  </div>
+  <div class="streifen" aria-hidden="true"><i></i><i></i><i></i></div>
+</header>
+{{ end }}
+
+{{ define "main" }}
+{{ with .Params.fakten }}
+<section class="fakten" aria-label="Die Genossenschaft in Zahlen">
+  <div class="container fakten__grid">
+    {{ range . }}<div class="fakt"><span class="fakt__zahl">{{ .zahl }}</span><span class="fakt__text">{{ .text }}</span></div>{{ end }}
+  </div>
+</section>
+{{ end }}
+
+{{- /* Hervorgehobene Neuigkeiten und Termine (featured: true im Seitenkopf) */ -}}
+{{ $oeffentlich := where site.RegularPages "Params.unlisted" "ne" true }}
+{{ $fn := first 2 (where (where $oeffentlich "Section" "neuigkeiten") "Params.featured" true).ByDate.Reverse }}
+{{ $ft := sort (where (where $oeffentlich "Section" "termine") "Params.featured" true) "Date" "asc" }}
+{{ if or $fn $ft }}
+<section class="section section--alt" id="wichtig">
+  <div class="container container--text">
+    <div class="section__header zeig"><span class="tag">Jetzt wichtig</span><h2>Das steht an</h2></div>
+    <div class="termine">
+      {{ range $ft }}{{ partial "termin.html" (dict "seite" . "h" "h3") }}{{ end }}
+      {{ range $fn }}{{ partial "termin.html" (dict "seite" . "h" "h3") }}{{ end }}
+    </div>
+  </div>
+</section>
+{{ end }}
+
+<section class="section" id="genossenschaft">
+  <div class="container container--text prose">
+    {{ partial "text.html" . }}
+  </div>
+</section>
+
+{{ with site.GetPage "/neuigkeiten" }}
+<section class="section section--alt home-news" id="neuigkeiten">
+  <div class="container">
+    <div class="section__header zeig"><span class="tag">Neuigkeiten</span><h2>Was gerade passiert</h2></div>
+    <div class="news-grid">{{ range first 3 (where .RegularPages.ByDate.Reverse "Params.unlisted" "ne" true) }}{{ partial "news-card.html" (dict "seite" .) }}{{ end }}</div>
+    <p class="section__more"><a class="btn btn--outline" href="{{ .RelPermalink }}">Alle Neuigkeiten {{ partial "icon.html" "pfeil" }}</a></p>
+  </div>
+</section>
+{{ end }}
+
+{{ $ab := now.AddDate 0 0 -1 }}
+{{ with sort (where (where $oeffentlich "Section" "termine") "Date" "ge" $ab) "Date" "asc" }}
+<section class="section" id="termine">
+  <div class="container container--text">
+    <div class="section__header zeig"><span class="tag">Termine</span><h2>Die nächsten Termine</h2></div>
+    <div class="termine">{{ range first 3 . }}{{ partial "termin.html" (dict "seite" . "h" "h3") }}{{ end }}</div>
+    <p class="section__more"><a class="btn btn--outline" href="{{ "termine/" | relURL }}">Alle Termine {{ partial "icon.html" "pfeil" }}</a></p>
+  </div>
+</section>
+{{ end }}
+
+<section class="kontakt">
+  <div class="container kontakt__inner zeig">
+    <div><h2>Mach mit bei der Bürgerenergie</h2><p>Mitglied wirst du mit einem Geschäftsanteil. Fragen beantworten wir gern per Mail.</p></div>
+    <p class="knopfzeile" style="margin:0 !important">
+      <a class="btn btn--white" href="{{ "mitmachen/zeichnung/" | relURL }}">Mitglied werden</a>
+      {{ with site.Params.social.email }}{{ $t := split . "@" }}<a class="btn btn--ghost" href="{{ printf "&#109;&#97;&#105;&#108;&#116;&#111;&#58;%s&#64;%s" (index $t 0) (index $t 1) | safeHTMLAttr }}">{{ partial "icon.html" "mail" }} {{ printf "%s&#64;%s" (index $t 0) (index $t 1) | safeHTML }}</a>{{ end }}
+    </p>
+  </div>
+</section>
 {{ end }}

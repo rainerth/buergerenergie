@@ -1,0 +1,15 @@
+{{- /* Karte einer Neuigkeit. Aufruf: partial "news-card.html" (dict "seite" . "h" "h2") */ -}}
+{{- $p := .seite -}}{{- $h := .h | default "h3" -}}
+<article class="card news-card">
+  <a class="news-card__img" href="{{ $p.RelPermalink }}" tabindex="-1" aria-hidden="true">
+    {{- /* Bild: featured_image aus dem Seitenkopf, sonst das erste Bild im Text (Baustein optimized-image) */ -}}
+    {{- $bild := $p.Params.featured_image | default "" -}}
+    {{- if not $bild }}{{ range first 1 (findRE `optimized-image[^>]*?name="[^"]+\.(?:jpe?g|png|webp)"` $p.RawContent) }}{{ $bild = printf "/img/%s" (index (findRESubmatch `name="([^"]+)"` .) 0 1) }}{{ end }}{{ end -}}
+    {{ with $bild }}{{ with resources.Get (strings.TrimPrefix "/" .) }}{{ $b := .Fill "800x500 webp q80" }}<img src="{{ $b.RelPermalink }}" width="{{ $b.Width }}" height="{{ $b.Height }}" alt="" loading="lazy" decoding="async">{{ else }}<img src="{{ . | relURL }}" alt="" loading="lazy" decoding="async">{{ end }}{{ else }}<img class="news-card__logo" src="{{ site.Params.logo | relURL }}" alt="" loading="lazy">{{ end }}
+  </a>
+  <div class="news-card__body">
+    <p class="news-card__meta"><time datetime="{{ $p.Date.Format "2006-01-02" }}">{{ $p.Date.Format "02.01.2006" }}</time></p>
+    {{ printf "<%s class=\"news-card__titel\">" $h | safeHTML }}<a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>{{ printf "</%s>" $h | safeHTML }}
+    <p>{{ with $p.Description }}{{ . | truncate 220 }}{{ else }}{{ with $p.Params.subtitle }}{{ . }}{{ else }}{{ $p.Summary | plainify | truncate 180 }}{{ end }}{{ end }}</p>
+  </div>
+</article>

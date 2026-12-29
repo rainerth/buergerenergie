@@ -1,36 +1,16 @@
 {{ define "main" }}
-<article>
-    <div class="container">
-        <div class="row">
-            <!-- Post Container -->
-            <div class="col-lg-8 col-lg-offset-1 col-md-8 col-md-offset-1 col-sm-12 col-xs-12 post-container">
-                <h1>{{ .Title }}</h1>
-                {{ .Content }}
-                
-                <hr>
-                
-                {{/* Neuigkeiten: Nur vergangene und heutige Artikel anzeigen, _index.md ausschließen */}}
-                {{ $filteredPages := where (where (where .Pages "Kind" "page") "Date" "le" now) "Params.unlisted" "ne" true }}
-                {{ range sort $filteredPages "Date" "desc" }}
-                <div style="margin-bottom: 30px; border-left: 4px solid #2c5530; padding-left: 15px;">
-                    <h3><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
-                    <p class="text-muted">
-                        <i class="fa fa-calendar"></i> {{ .Date.Format "02.01.2006" }}
-                    </p>
-                    {{ if .Summary }}
-                        <p>{{ .Summary | plainify }}</p>
-                    {{ else }}
-                        <p>{{ .Content | plainify | truncate 200 }}</p>
-                    {{ end }}
-                    <a href="{{ .Permalink }}">Weiterlesen →</a>
-                </div>
-                {{ end }}
-
-                {{ partial "pagination.html" . }}
-            </div>
-            
-            {{ partial "sidebar.html" . }}
-        </div>
-    </div>
-</article>
+<section class="section">
+  <div class="container">
+    {{ with partial "text.html" . }}<div class="prose container--text">{{ . }}</div>{{ end }}
+    {{ $p := .Paginate (where .RegularPages.ByDate.Reverse "Params.unlisted" "ne" true) 12 }}
+    <div class="news-grid">{{ range $p.Pages }}{{ partial "news-card.html" (dict "seite" . "h" "h2") }}{{ end }}</div>
+    {{ if gt $p.TotalPages 1 }}
+    <nav class="pager" aria-label="Seiten">
+      {{ if $p.HasPrev }}<a class="btn btn--outline" href="{{ $p.Prev.URL }}">&larr; Neuere</a>{{ else }}<span></span>{{ end }}
+      <span class="pager__pos">Seite {{ $p.PageNumber }} von {{ $p.TotalPages }}</span>
+      {{ if $p.HasNext }}<a class="btn btn--outline" href="{{ $p.Next.URL }}">Ältere &rarr;</a>{{ else }}<span></span>{{ end }}
+    </nav>
+    {{ end }}
+  </div>
+</section>
 {{ end }}

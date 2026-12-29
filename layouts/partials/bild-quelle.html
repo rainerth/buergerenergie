@@ -1,0 +1,13 @@
+{{- /* Sucht die Datei zu einer Bildangabe und liefert sie als Resource (oder false).
+       "bild.jpg"          liegt im Ordner der Seite, neben index.md
+       "/images/bild.jpg"  liegt unter assets/images/ (Bilder fuer mehrere Seiten)
+       Aufruf: partial "bild-quelle.html" (dict "src" "bild.jpg" "seite" .) */ -}}
+{{- $src := .src -}}
+{{- $r := false -}}
+{{- with .seite -}}
+  {{- $rel := $src -}}
+  {{- if hasPrefix $src .RelPermalink }}{{ $rel = strings.TrimPrefix .RelPermalink $src }}{{ end -}}
+  {{- if and $rel (not (hasPrefix $rel "/")) }}{{ with .Resources.Get $rel }}{{ $r = . }}{{ end }}{{ end -}}
+{{- end -}}
+{{- if and (not $r) (hasPrefix $src "/") }}{{ with resources.Get (strings.TrimPrefix "/" $src) }}{{ $r = . }}{{ end }}{{ end -}}
+{{- return $r -}}

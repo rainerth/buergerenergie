@@ -1,7 +1,6 @@
 baseURL = 'https://www.buergerenergie-bhz.de'
 locale = 'de'
 title = 'Bürgerenergie Bösingen-Herrenzimmern eG'
-theme = 'hugo-theme-cleanwhite'
 copyright = 'Bürgerenergie Bösingen-Herrenzimmern eG'
 
 #frontpage pagination
@@ -9,6 +8,7 @@ copyright = 'Bürgerenergie Bösingen-Herrenzimmern eG'
 pagerSize = 10
 
 enableRobotsTXT = true
+pluralizeListTitles = false
 buildFuture = true
 
 [markup]
@@ -35,6 +35,8 @@ home = ["HTML", "RSS"]
 	header_image_fallback = "img/buergerenergie-bhz-106063041-hero.png"
 
 	slogan = "Energie in Bürgerhand"
+	# Kopfbild aller Seiten: Datei unter assets/, wird beim Bauen verkleinert
+	hero_bild = "img/2026-12_SKB_Boesingen_PV_Luftbild.jpg"
 	SEOTitle = "Bürgerenergie Bösingen-Herrenzimmern eG"
 	SEODescription = "Bürgerenergie 78662 Bösingen - eingetragene Bürgerenergiegenossenschaft"
 	SEOKeywords = "Bürgerenergie, Energie, Klimaschutz, 78662 Bösingen"
@@ -93,3 +95,32 @@ home = ["HTML", "RSS"]
 	# Search configuration
 	search = true
 	search_provider = "pagefind"
+
+# Hauptmenü: Reihenfolge über weight, "knopf" hebt den Eintrag als Schaltfläche hervor
+[menus]
+	[[menus.main]]
+	name = "Projekte"
+	url = "/projekte/"
+	weight = 10
+	[[menus.main]]
+	name = "Neuigkeiten"
+	url = "/neuigkeiten/"
+	weight = 20
+	[[menus.main]]
+	name = "Termine"
+	url = "/termine/"
+	weight = 30
+	[[menus.main]]
+	name = "Dokumente"
+	url = "/dokumente/"
+	weight = 40
+	[[menus.main]]
+	name = "FAQ"
+	url = "/faq/"
+	weight = 50
+	[[menus.main]]
+	name = "Mitglied werden"
+	url = "/mitmachen/zeichnung/"
+	weight = 60
+		[menus.main.params]
+		knopf = true

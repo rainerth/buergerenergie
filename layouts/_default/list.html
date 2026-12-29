@@ -1,51 +1,11 @@
 {{ define "main" }}
-<article>
-    <div class="container">
-        <div class="row">
-            <!-- Post Container -->
-            <div class="col-lg-8 col-lg-offset-1 col-md-8 col-md-offset-1 col-sm-12 col-xs-12 post-container">
-                <h1>{{ .Title }}</h1>
-                {{ .Content }}
-                
-                <hr>
-                
-                {{/* Datumsfilterung je nach Section */}}
-                {{ if eq .Section "neuigkeiten" }}
-                    {{/* Posts: Nur vergangene und heutige Artikel anzeigen */}}
-                    {{ $filteredPages := where (where .Pages "Date" "le" now) "Params.unlisted" "ne" true }}
-                    {{ range sort $filteredPages "Date" "desc" }}
-                    <div style="margin-bottom: 30px;">
-                        <h3><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
-                        <p class="text-muted">{{ .Date.Format "02.01.2006" }}</p>
-                        {{ if .Summary }}
-                            <p>{{ .Summary }}</p>
-                        {{ else }}
-                            <p>{{ .Content | truncate 200 }}</p>
-                        {{ end }}
-                        <a href="{{ .Permalink }}">Weiterlesen →</a>
-                    </div>
-                    {{ end }}
-                {{ else }}
-                    {{/* Andere Sections: Alle Pages anzeigen, aber unlisted ausblenden */}}
-                    {{ range where .Pages "Params.unlisted" "ne" true }}
-                    <div style="margin-bottom: 30px;">
-                        <h3><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
-                        <p class="text-muted">{{ .Date.Format "02.01.2006" }}</p>
-                        {{ if .Summary }}
-                            <p>{{ .Summary }}</p>
-                        {{ else }}
-                            <p>{{ .Content | truncate 200 }}</p>
-                        {{ end }}
-                        <a href="{{ .Permalink }}">Weiterlesen →</a>
-                    </div>
-                    {{ end }}
-                {{ end }}
-                
-                {{ .Paginator }}
-            </div>
-            
-            {{ partial "sidebar.html" . }}
-        </div>
-    </div>
-</article>
+<section class="section">
+  {{ partial "inhalt.html" . }}
+  {{ if or (eq .Kind "term") (eq .Kind "taxonomy") }}
+  <div class="container"><div class="news-grid">
+    {{ if eq .Kind "taxonomy" }}{{ range .Pages.ByTitle }}<a class="chip" href="{{ .RelPermalink }}">{{ .LinkTitle }} <small>{{ len .Pages }}</small></a>{{ end }}
+    {{ else }}{{ range where .Pages.ByDate.Reverse "Params.unlisted" "ne" true }}{{ partial "news-card.html" (dict "seite" . "h" "h2") }}{{ end }}{{ end }}
+  </div></div>
+  {{ end }}
+</section>
 {{ end }}

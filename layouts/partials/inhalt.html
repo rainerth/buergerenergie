@@ -1,0 +1,13 @@
+{{- /* Fliesstext einer Seite, ab vier Zwischenueberschriften mit Inhaltsverzeichnis am Rand */ -}}
+{{- $n := len (findRE `<h2[ >]` .Content) -}}
+{{- if and (ge $n 4) (not .Params.ohne_inhalt) }}
+<div class="container mit-inhalt">
+  <aside class="inhalt" aria-label="Auf dieser Seite">
+    <p class="inhalt__titel">Auf dieser Seite</p>
+    {{ .TableOfContents }}
+  </aside>
+  <div class="prose">{{ partial "text.html" . }}{{ .Scratch.Get "nach" }}</div>
+</div>
+{{- else }}
+<div class="container container--text prose">{{ partial "text.html" . }}{{ .Scratch.Get "nach" }}</div>
+{{- end }}

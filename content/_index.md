@@ -6,6 +6,22 @@ title: Bürgerenergie Bösingen-Herrenzimmern eG
 subtitle: "Energie in Bürgerhand — bist du dabei?"
 description: Bürgerenergiegenossenschaft Bösingen-Herrenzimmern
 draft: false
+# Kopf der Startseite
+hero:
+  etikett: "Bürgerenergiegenossenschaft"
+  zeile1: "Energie in"
+  zeile2: "Bürgerhand"
+  text: "Wir bauen Energieprojekte in Bösingen und Herrenzimmern, finanziert von den Bürgerinnen und Bürgern, mit Nutzen für die Gemeinde."
+# Zahlenleiste unter dem Kopfbild
+fakten:
+  - zahl: "150"
+    text: "Mitglieder (Stand 20.12.2026)"
+  - zahl: "135.000 €"
+    text: "Eigenkapital gezeichnet"
+  - zahl: "99 kWp"
+    text: "Photovoltaik auf dem Schulkomplex"
+  - zahl: "48 kWh"
+    text: "Batteriespeicher, in Betrieb seit 12.12.2026"
 ---
 
 [Direkt zu Mitglied werden](#mitglied-werden)

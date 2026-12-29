@@ -1,0 +1,2 @@
+{{- /* true, wenn die Seite nicht in Suchmaschinen soll */ -}}
+{{- return (or .Params.unlisted .Params.robotsNoIndex (eq .Section "intern") (eq .Section "search") (eq .Kind "taxonomy") (eq .Kind "term") (eq .Kind "404")) -}}

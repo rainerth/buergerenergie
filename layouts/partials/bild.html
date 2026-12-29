@@ -1,0 +1,18 @@
+{{- /* Bild verkleinert und als WebP ausgeben. Die Datei liegt im Ordner der Seite oder unter assets/
+       (siehe bild-quelle.html); alles andere wird unveraendert eingebunden.
+       Aufruf: partial "bild.html" (dict "src" "bild.jpg" "seite" . "alt" "..." "breiten" (slice 480 960) "sizes" "...") */ -}}
+{{- $src := .src -}}
+{{- $alt := .alt | default "" -}}
+{{- $breiten := .breiten | default (slice 480 900 1600) -}}
+{{- $sizes := .sizes | default "(max-width: 860px) 100vw, 860px" -}}
+{{- $img := partial "bild-quelle.html" (dict "src" $src "seite" .seite) -}}
+{{- if and $img (eq $img.ResourceType "image") (not (findRE `(?i)\.(gif|svg)$` $src)) -}}
+  {{- $set := slice -}}{{- $letzte := "" -}}
+  {{- range $breiten -}}
+    {{- if le . $img.Width -}}{{- $v := $img.Resize (printf "%dx webp" .) -}}{{- $set = $set | append (printf "%s %dw" $v.RelPermalink .) -}}{{- $letzte = $v -}}{{- end -}}
+  {{- end -}}
+  {{- if not $letzte -}}{{- $letzte = $img.Resize (printf "%dx webp" $img.Width) -}}{{- $set = slice (printf "%s %dw" $letzte.RelPermalink $img.Width) -}}{{- end -}}
+  <img src="{{ $letzte.RelPermalink }}" srcset="{{ delimit $set ", " }}" sizes="{{ $sizes }}" width="{{ $letzte.Width }}" height="{{ $letzte.Height }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+{{- else -}}
+  <img src="{{ with $img }}{{ .RelPermalink }}{{ else }}{{ $src }}{{ end }}" alt="{{ $alt }}" loading="lazy" decoding="async">
+{{- end -}}

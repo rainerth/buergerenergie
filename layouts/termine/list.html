@@ -1,43 +1,15 @@
 {{ define "main" }}
-<article>
-    <div class="container">
-        <div class="row">
-            <!-- Post Container -->
-            <div class="col-lg-8 col-lg-offset-1 col-md-8 col-md-offset-1 col-sm-12 col-xs-12 post-container">
-                <h1>{{ .Title }}</h1>
-                {{ .Content }}
-                
-                <hr>
-                
-                {{/* Grenzdatum berechnen - konfigurierbare Tage zurück ab Build-Zeit */}}
-                {{ $cutoff := now.AddDate 0 0 -4 }}
-                {{/* Alle Termine-Seiten auf >= cutoff filtern, _index.md ausschließen */}}
-                {{ $events := where (where (where site.RegularPages "Section" "termine") "Kind" "page") "Date" "ge" $cutoff }}
-                {{/* Sortieren nach Datum aufsteigend (chronologisch) */}}
-                {{ $events = sort $events "Date" "asc" }}
-                {{ range $events }}
-                <div style="margin-bottom: 30px; border-left: 4px solid #2c5530; padding-left: 15px;">
-                    <h3><a href="{{ .Permalink }}">{{ .Title }}</a></h3>
-                    <p class="text-muted">
-                        <i class="fa fa-calendar"></i> {{ if or (ne (.Date.Hour) 0) (ne (.Date.Minute) 0) }}{{ .Date.Format "02.01.2006, 15:04" }} Uhr{{ else }}{{ .Date.Format "02.01.2006" }}{{ end }}
-                        {{ with .Params.location }}
-                        <br><i class="fa fa-map-marker"></i> {{ . }}
-                        {{ end }}
-                    </p>
-                    {{ if .Summary }}
-                        <p>{{ .Summary | plainify }}</p>
-                    {{ else }}
-                        <p>{{ .Content | plainify | truncate 200 }}</p>
-                    {{ end }}
-                    <a href="{{ .Permalink }}">Details →</a>
-                </div>
-                {{ end }}
-
-                {{ partial "pagination.html" . }}
-            </div>
-            
-            {{ partial "sidebar.html" . }}
-        </div>
-    </div>
-</article>
+<section class="section">
+  <div class="container container--text">
+    {{ with partial "text.html" . }}<div class="prose">{{ . }}</div>{{ end }}
+    {{- /* kommende Termine, dazu die der letzten Tage (Bauzeitpunkt) */ -}}
+    {{ $ab := now.AddDate 0 0 -4 }}
+    {{ $alle := where (where site.RegularPages "Section" "termine") "Params.unlisted" "ne" true }}
+    {{ $kommend := sort (where $alle "Date" "ge" $ab) "Date" "asc" }}
+    {{ $frueher := first 6 (sort (where $alle "Date" "lt" $ab) "Date" "desc") }}
+    {{ if $kommend }}<div class="termine">{{ range $kommend }}{{ partial "termin.html" (dict "seite" . "h" "h2") }}{{ end }}</div>
+    {{ else }}<p class="lead">Zurzeit steht kein Termin an. Neue Termine kündigen wir hier und per Mail an die Mitglieder an.</p>{{ end }}
+    {{ with $frueher }}<h2 style="margin-top:56px">Frühere Termine</h2><div class="termine">{{ range . }}{{ partial "termin.html" (dict "seite" . "h" "h3") }}{{ end }}</div>{{ end }}
+  </div>
+</section>
 {{ end }}

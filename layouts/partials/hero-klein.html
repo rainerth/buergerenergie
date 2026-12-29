@@ -1,0 +1,15 @@
+<header class="hero hero--klein">
+  <div class="hero__bg"></div>
+  <div class="container hero__content">
+    {{ if not .IsHome }}
+    <nav class="krumen" aria-label="Du bist hier">
+      <a href="{{ "/" | relURL }}">Start</a>
+      {{ range .Ancestors.Reverse }}{{ if not .IsHome }}<span>/</span><a href="{{ .RelPermalink }}">{{ .LinkTitle }}</a>{{ end }}{{ end }}
+    </nav>
+    {{ end }}
+    <h1 class="hero__title">{{ .Title }}</h1>
+    {{ with .Params.subtitle }}<p class="hero__sub">{{ . }}</p>{{ end }}
+    {{ if and .IsPage (eq .Section "neuigkeiten") }}<p class="hero__meta"><time datetime="{{ .Date.Format "2006-01-02" }}">{{ .Date.Format "02.01.2006" }}</time>{{ with .Params.author }} · {{ . }}{{ end }}</p>{{ end }}
+  </div>
+  <div class="streifen" aria-hidden="true"><i></i><i></i><i></i></div>
+</header>

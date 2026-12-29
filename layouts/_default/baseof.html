@@ -1,27 +1,16 @@
 <!DOCTYPE html>
-<html lang="{{ site.Params.htmlLang | default "de" }}"{{ if .Params.unlisted }} data-pagefind-ignore="all"{{ end }}>
+<html lang="de">
+<head>
 {{ partial "head.html" . }}
+</head>
+<body class="{{ if .IsHome }}is-home{{ end }}">
 {{ partial "nav.html" . }}
-<!-- Page Header -->
-{{ block "header" .}}
-<header class="intro-header" style="background-image: url('{{ .Site.Params.header_image | relURL }}')">
-    <div class="container">
-        <div class="row">
-            <div class="col-lg-8 col-lg-offset-1 col-md-8 col-md-offset-1 col-sm-12 col-xs-12">
-                <div class="site-heading">
-                    <h1>{{ .Site.Title}} </h1>
-                    <!--<hr class="small">-->
-		    <span class="subheading">{{ .Site.Params.slogan }}</span>
-                </div>
-            </div>
-        </div>
-    </div>
-</header>
-{{ end }}
-
-{{ block "main" . }}
-{{ end }}
-
+{{ block "header" . }}{{ partial "hero-klein.html" . }}{{ end }}
+<main id="inhalt"{{ if eq .Section "intern" }} data-pagefind-ignore{{ end }}>
+{{ block "main" . }}{{ end }}
+</main>
 {{ partial "footer.html" . }}
+{{- $kopf := printf "/*! buergerenergie-bhz.de Skript | Stand %s | (c) %s */\n" (site.Params.versionjs | default "lokal") site.Title | resources.FromString "js/kopf.js" -}}
+{{ with slice $kopf (resources.Get "js/beg.js" | minify) | resources.Concat "js/beg.js" | fingerprint }}<script src="{{ .RelPermalink }}" defer></script>{{ end }}
 </body>
 </html>

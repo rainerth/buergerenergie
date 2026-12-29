@@ -1,0 +1,14 @@
+{{- /* Ein Termin als Karte. Aufruf: partial "termin.html" (dict "seite" . "h" "h2") */ -}}
+{{- $p := .seite -}}{{- $h := .h | default "h3" -}}
+{{- $monate := slice "Jan" "Feb" "Mär" "Apr" "Mai" "Jun" "Jul" "Aug" "Sep" "Okt" "Nov" "Dez" -}}
+<article class="card termin">
+  <div class="termin__tag"><b>{{ $p.Date.Format "02" }}</b><span>{{ index $monate (sub (int $p.Date.Month) 1) }} {{ $p.Date.Format "2006" }}</span></div>
+  <div>
+    {{ printf "<%s>" $h | safeHTML }}<a href="{{ $p.RelPermalink }}">{{ $p.Title }}</a>{{ printf "</%s>" $h | safeHTML }}
+    <p class="termin__meta">
+      {{- if $p.Params.dates }}{{ range $i, $d := $p.Params.dates }}{{ if $i }} · {{ end }}{{ $d.date }}{{ with $d.location }}, {{ . }}{{ end }}{{ end }}
+      {{- else }}{{ if or (ne $p.Date.Hour 0) (ne $p.Date.Minute 0) }}{{ $p.Date.Format "15:04" }} Uhr{{ end }}{{ with $p.Params.location }}{{ if or (ne $p.Date.Hour 0) (ne $p.Date.Minute 0) }} · {{ end }}{{ . }}{{ end }}{{ end -}}
+    </p>
+    <p>{{ with $p.Description }}{{ . }}{{ else }}{{ with $p.Params.subtitle }}{{ . }}{{ else }}{{ $p.Summary | plainify | truncate 200 }}{{ end }}{{ end }}</p>
+  </div>
+</article>
