@@ -1,3 +1,5 @@
+> **Veraltet seit 29.12.2026:** Diese Datei beschreibt das frühere Theme-Design (`static/css/buergerenergie.css`). Das aktuelle Stylesheet ist `assets/css/beg.css`; siehe `CLAUDE.md`, Abschnitt Architecture.
+
 # CSS-Klassen Kurzreferenz
 
 ## 🎯 Häufig verwendete Klassen

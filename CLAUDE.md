@@ -9,7 +9,11 @@ This is a Hugo static site for "Bürgerenergie Bösingen-Herrenzimmern eG" (regi
 ## Architecture
 
 - **Site Root**: `/beg/` directory contains the Hugo site
-- **Theme**: Uses `hugo-theme-cleanwhite` as a Git submodule in `/themes/`
+- **Design (seit 29.12.2026)**: eigene Vorlagen ohne Theme, Aufbau wie bei dfvb.de. Vorlagen in `/layouts/`, ein Stylesheet `assets/css/beg.css` (Farben und Abstände in `:root`), ein Skript `assets/js/beg.js`. Kein Bootstrap, kein Font Awesome, kein jQuery. Der Ordner `themes/hugo-theme-cleanwhite` liegt noch im Repo, wird aber nicht mehr geladen (`theme` ist aus `hugo.toml` entfernt).
+- **Startseite**: Kopftext (`hero`) und Zahlenleiste (`fakten`) stehen im Seitenkopf von `content/_index.md`. Die Mitgliederzahl dort von Hand aktuell halten. Das Kopfbild aller Seiten ist `params.hero_bild` in `hugo.toml` (Datei unter `assets/`).
+- **Menü**: `[menus]` in `hugo.toml`; `knopf = true` hebt einen Eintrag als Schaltfläche hervor.
+- **Karten der Neuigkeiten**: Bild aus `featured_image` im Seitenkopf, sonst das erste `optimized-image` im Text, sonst das Logo.
+- **Überschriften**: Der Seitentitel steht im Kopfbild. Eine gleichlautende `# Überschrift` am Textanfang wird nicht doppelt ausgegeben, weitere `#` werden zu `##`.
 - **Content Structure**:
   - `/content/neuigkeiten/`: News articles about energy topics and partnerships
   - `/content/termine/`: Events and meetings
@@ -75,7 +79,7 @@ The `build.sh` script handles the complete build process:
 
 - **Base URL**: https://www.buergerenergie-bhz.de (Alias: www.buergerenergie-boesingen.de — gleicher Hugo-public/-Output via Symlink)
 - **Language**: German (de)
-- **Theme**: Clean White with custom energy/nature CSS (`/static/css/buergerenergie.css`)
+- **Design**: eigene Vorlagen, `assets/css/beg.css` (das frühere `static/css/buergerenergie.css` wird nicht mehr geladen)
 - **Search**: PageFind with German language support
 - **Navigation**: Neuigkeiten, Termine, Dokumente, Impressum
 

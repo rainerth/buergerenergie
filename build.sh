@@ -56,6 +56,12 @@ fi
 # -----------------------------------------------------------------------------
 # Hugo-Build + PageFind
 # -----------------------------------------------------------------------------
+# Stand fuer die Kopfzeilen von CSS/JS und das Meta-Feld "version": Datum und Commit der letzten Aenderung
+stand() { git log -1 --format='%cs %h' -- "$@" 2>/dev/null || true; }
+export HUGO_PARAMS_VERSION="$(stand .)"
+export HUGO_PARAMS_VERSIONCSS="$(stand assets/css/beg.css)"
+export HUGO_PARAMS_VERSIONJS="$(stand assets/js/beg.js)"
+
 hugo --cleanDestinationDir --buildFuture
 
 if [ $? -eq 0 ]; then

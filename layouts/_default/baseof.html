@@ -3,10 +3,10 @@
 <head>
 {{ partial "head.html" . }}
 </head>
-<body class="{{ if .IsHome }}is-home{{ end }}">
+<body class="{{ if .IsHome }}is-home{{ end }}"{{ if partial "noindex.html" . }} data-pagefind-ignore="all"{{ end }}>
 {{ partial "nav.html" . }}
 {{ block "header" . }}{{ partial "hero-klein.html" . }}{{ end }}
-<main id="inhalt"{{ if eq .Section "intern" }} data-pagefind-ignore{{ end }}>
+<main id="inhalt">
 {{ block "main" . }}{{ end }}
 </main>
 {{ partial "footer.html" . }}
